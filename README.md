@@ -1,28 +1,32 @@
 # ord
 
-Desktop wrapper for [demo.dentisapp.com](https://demo.dentisapp.com/).
+# تطبيق سطح مكتب بيثون
 
-## Getting started
+تطبيق بيثون بسيط لإدارة مواعيد وملحوظات المرضى بدون أي اتصال بمواقع خارجية.
 
-1. Install dependencies (requires access to the npm registry):
+## المتطلبات
+- بايثون 3.10 أو أحدث.
+- لا توجد مكتبات خارجية إضافية مطلوبة (يُستخدم `tkinter` المدمج مع بايثون).
+
+## خطوات التشغيل
+1. (اختياري) إنشاء بيئة افتراضية:
    ```bash
-   npm install
+   python -m venv .venv
+   source .venv/bin/activate  # على Windows: .venv\\Scripts\\activate
    ```
-2. Run the desktop app:
+2. تشغيل التطبيق:
    ```bash
-   npm start
+   python main.py
    ```
 
-The Electron shell opens `demo.dentisapp.com` in a dedicated window and routes external links to your default browser.
+## طريقة الاستخدام
+1. أدخل اسم المريض، التاريخ (مثلاً 2025-01-01)، والملحوظة.
+2. اضغط على **إضافة الموعد** لإدراج السجل في الجدول.
+3. يمكن تحديد سجل ثم استخدام:
+   - **تأشير كمكتمل** لتغيير حالة الموعد إلى تمّت الزيارة.
+   - **حذف السجل** لإزالته.
+4. يتم حفظ البيانات محلياً في ملف `data/appointments.json` عند كل تعديل.
 
-## طريقة الاستعمال
-
-1. ثبّت الحزم باستخدام الأمر:
-   ```bash
-   npm install
-   ```
-2. شغّل التطبيق بكتابة:
-   ```bash
-   npm start
-   ```
-3. سيظهر لك نافذة سطح المكتب تعرض موقع `demo.dentisapp.com` مباشرة، وأي رابط خارجي سيفتح في المتصفّح الافتراضي لديك.
+## ملاحظات
+- التطبيق يعمل بالكامل محلياً ولا يعتمد على أي موقع أو اتصال إنترنت.
+- يمكن نقل مجلد المشروع لأي جهاز وتشغيله مباشرة مع وجود بايثون.
